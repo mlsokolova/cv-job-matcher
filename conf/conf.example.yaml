@@ -1,0 +1,50 @@
+# Candidate + pipeline config for SKILL.md (match-cv-to-job).
+# Copy to conf.yaml and fill with your own values. Do not commit real personal data.
+
+name: "Your Name"
+# Used in CV filenames: {{ name_slug }}_{{ job_name }}_{{ company }}.{doc,pdf}
+name_slug: "Your_Name"
+
+contacts:
+  email: "you@example.com"
+  phone: "+00000000000"
+  linkedin: "https://www.linkedin.com/in/your-profile"
+  telegram: "https://t.me/your_handle"
+
+portfolio:
+  - "https://github.com/you/project-one"
+  - "https://github.com/you/project-two"
+
+paths:
+  # Source CVs for experience bootstrap (SKILL first iteration if experience/ missing)
+  applications_dir: "applications"
+  experience_dir: "experience"
+  experience_md_glob: "experience/*.md"
+  experience_txt_glob: "experience/*.txt"
+  # Interview / CAR stories (optional). Adjust glob to your layout.
+  stories_glob: "applications/**/*-stor*"
+  job_profile_template: "template/job_profile_template.md"
+  cv_template: "template/CV_template.doc"
+  cvs_dir: "CVs"
+  application_history: "CVs/application_history.ods"
+  target_jobs: "jobs/target_jobs.yaml"
+  conf: "conf/conf.yaml"
+
+cv:
+  # Output: {{ paths.cvs_dir }}/{{ company }}/{{ name_slug }}_{{ job_name }}_{{ company }}.{doc,pdf}
+  # Profile: {{ paths.cvs_dir }}/{{ company }}/job_profile_{{ YYYY-MM-DD }}.md
+  soft_skills_count: 3
+  hard_skills_count: 5
+  max_role_blocks: 6
+  min_bullets_primary_role: 3
+  bullets_other_roles: "2-3"
+  single_page: true
+  profile_sentences: "3-5"
+  # Contact values in the CV are hyperlinks; RGB 0–255
+  contact_link_color: [0, 0, 255]
+
+generation:
+  uno_port: 2022
+  soffice_filter: "MS Word 97"
+  # Optional local UNO helper; skill can generate without a committed script
+  reference_script: "scripts/README.md"

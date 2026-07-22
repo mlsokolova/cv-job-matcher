@@ -1,0 +1,7 @@
+# Example job queue for SKILL.md. Copy to target_jobs.yaml and edit.
+# Each entry: company (folder slug), job_title, job_name (filename slug), url (or path under jobs/).
+
+- company: Example_Company
+  job_title: Data Engineer
+  job_name: Data_Engineer
+  url: jobs/DE-Example.txt
